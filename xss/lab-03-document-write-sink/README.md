@@ -39,11 +39,11 @@ Since the input query is placed inside the src attribute of an img tag within do
 
 Submit the following payload in the search box:
 
-" onload="alert(1)
+`" onload="alert(1)`
 
 Alternatively, closing the tag entirely also triggers execution:
 
-"><script>alert(1)</script>
+`"><script>alert(1)</script>`
 
 When the page renders, document.write() writes the broken img element into the DOM:
 
