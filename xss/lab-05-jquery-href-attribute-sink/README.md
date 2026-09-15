@@ -16,9 +16,9 @@ Inspect the page source code (Ctrl+U or F12 Developer Tools) to analyze how the 
 
 The feedback page contains the following jQuery script:
 
-$(function() {
+`$(function() {
     $('#backLink').attr("href", (new URLSearchParams(window.location.search)).get('returnPath'));
-});
+});`
 
 Vulnerability Analysis:
 * Source: location.search (retrieved via URLSearchParams from the returnPath parameter in the URL).
